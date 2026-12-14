@@ -11,6 +11,12 @@
   <a href="README.tr.md">Türkçe</a>
 </p>
 
+> **Unofficial macOS 15 fork.** This copy runs on macOS 15 (Sequoia) and later.
+> Upstream needs macOS 26. macOS 15 has no `NSGlassEffectView`, so
+> `macos/Sources/RustyFiles/GlassCompat.swift` draws a system blur with the same class name and members.
+> Everything else follows upstream. Not affiliated with the original author; the MIT licence and
+> copyright stay as in [LICENSE](LICENSE).
+
 <img alt="rustyfiles: a file manager for Windows and macOS that never freezes. Written in Rust. Drawn as a rustyfiles window on a folder of 100,000 files, opened in 105 ms" src="docs/readme/cover.png" width="100%">
 
 <p align="center">

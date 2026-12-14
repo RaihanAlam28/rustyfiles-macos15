@@ -280,7 +280,8 @@ enum SelfTest {
             check(fm.fileExists(atPath: b.appendingPathComponent("folder/inner/note.txt").path), "redo copy brings the copies back")
             // 4. a copy into its own folder is "name - Copy"
             Transfer(.copy, [a.appendingPathComponent("big.bin")], into: a).start(window: nil) { made in
-                check(made.first?.lastPathComponent == "big - Copy.bin", "copy into its own folder is named “- Copy”")
+                let copia = "big - " + String(localized: "Copy") + ".bin"
+                check(made.first?.lastPathComponent == copia, "copy into its own folder is named “- Copy”")
                 // 5. move within the volume, then undo it
                 let note = b.appendingPathComponent("folder/inner/note.txt")
                 Transfer(.move, [note], into: b).start(window: nil) { made in
